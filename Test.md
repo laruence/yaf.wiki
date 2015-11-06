@@ -1,3 +1,3 @@
 ```php
-echo 'Hello, wiki';
+echo 'hello, wiki';
 ```
